@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduVerse — Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">📚 <span>EduVerse</span></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+    </nav>
+    <div class="header-actions">
+      <div class="profile">Hi, Learner</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="dashboard-overview">
+      <h2>Your Progress</h2>
+      <div id="progress-list" class="progress-list"></div>
+    </section>
+
+    <section class="achievements">
+      <h3>Achievements</h3>
+      <div class="ach-grid">
+        <div class="ach-card">Profile Complete ✅</div>
+        <div class="ach-card">First Course Enrolled 🎉</div>
+        <div class="ach-card">100% Lesson Completion 🏆</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year4"></span> EduVerse</div>
+  </footer>
+</body>
+</html>
